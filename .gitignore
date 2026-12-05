@@ -3,6 +3,7 @@
 data/*
 !data/.keep
 *.csv
+!plans/**/*.csv
 
 # Blender Backups & Render Temp Files
 *.blend1

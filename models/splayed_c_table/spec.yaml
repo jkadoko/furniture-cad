@@ -1,0 +1,260 @@
+slug: splayed_c_table
+title: Walnut & Hard Maple Splayed-Slat Side Table
+overall_in: [20.0, 18.0, 25.0]
+ergonomic_anchor: '25.0" lounge armchair side-table height (standard 24"–26")'
+description: >-
+  Contemporary hardwood side table inspired by reference photo
+  FB_IMG_1721656265402.jpg. Features a rounded-corner 5/4 Black Walnut top
+  supported by ten fanned 1/2" Hard Maple vertical slats (reduced by symmetry
+  to just 3 unique slat patterns) that self-register into stepped top spline
+  notches and angled stopped mortises in twin arched 8/4 Black Walnut runner
+  feet bridged by twin 4/4 Hard Maple dowel-joined stretchers.
+
+parts:
+  - part_id: top_panel
+    label: Rounded-Corner Tabletop
+    subassembly: top
+    species: black_walnut
+    nominal_stock: "5/4"
+    length_in: 20.0
+    width_in: 18.0
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 1
+    center_in: [0.0, 0.0, 24.5]
+    bbox_min_in: [-10.0, -9.0, 24.0]
+    bbox_max_in: [10.0, 9.0, 25.0]
+    explode_offset_in: [0.0, 0.0, 7.5]
+    bevel_in: 0.08
+    corner_radius_in: 1.35
+    notes: Edge-glued 5/4 walnut panel with 10 stepped edge notches (5 per side).
+
+  - part_id: runner_left
+    label: Arched Base Runner Foot
+    subassembly: base
+    species: black_walnut
+    nominal_stock: "8/4"
+    length_in: 16.5
+    width_in: 2.5
+    thickness_in: 1.75
+    grain_axis: Y
+    quantity: 1
+    center_in: [-6.75, 0.0, 1.25]
+    bbox_min_in: [-7.625, -8.25, 0.0]
+    bbox_max_in: [-5.875, 8.25, 2.5]
+    explode_offset_in: [-3.2, 0.0, -2.5]
+    bevel_in: 0.08
+    notes: Left arched runner foot with 5 angled stopped slat mortises and 4 dowel bores.
+
+  - part_id: runner_right
+    label: Arched Base Runner Foot
+    subassembly: base
+    species: black_walnut
+    nominal_stock: "8/4"
+    length_in: 16.5
+    width_in: 2.5
+    thickness_in: 1.75
+    grain_axis: Y
+    quantity: 1
+    center_in: [6.75, 0.0, 1.25]
+    bbox_min_in: [5.875, -8.25, 0.0]
+    bbox_max_in: [7.625, 8.25, 2.5]
+    explode_offset_in: [3.2, 0.0, -2.5]
+    bevel_in: 0.08
+    notes: Right arched runner foot (mirror of runner_left).
+
+  - part_id: stretcher_front
+    label: Base Cross Stretcher
+    subassembly: base
+    species: hard_maple
+    nominal_stock: "4/4"
+    length_in: 12.75
+    width_in: 1.625
+    thickness_in: 0.75
+    grain_axis: X
+    quantity: 1
+    center_in: [0.0, -4.35, 1.45]
+    bbox_min_in: [-6.375, -4.725, 0.6375]
+    bbox_max_in: [6.375, -3.975, 2.2625]
+    explode_offset_in: [0.0, -1.5, -2.5]
+    bevel_in: 0.05
+    notes: Front horizontal stretcher with 3/8" twin dowel tenons at each end.
+
+  - part_id: stretcher_back
+    label: Base Cross Stretcher
+    subassembly: base
+    species: hard_maple
+    nominal_stock: "4/4"
+    length_in: 12.75
+    width_in: 1.625
+    thickness_in: 0.75
+    grain_axis: X
+    quantity: 1
+    center_in: [0.0, 4.35, 1.45]
+    bbox_min_in: [-6.375, 3.975, 0.6375]
+    bbox_max_in: [6.375, 4.725, 2.2625]
+    explode_offset_in: [0.0, 1.5, -2.5]
+    bevel_in: 0.05
+    notes: Rear horizontal stretcher (identical to stretcher_front).
+
+  - part_id: slat_center_pair
+    label: Splayed Slat — Pattern A (Center)
+    subassembly: slat_fans
+    species: hard_maple
+    nominal_stock: "1/2"
+    length_in: 24.0
+    width_in: 1.0
+    thickness_in: 0.5
+    grain_axis: Z
+    quantity: 2
+    center_in: [0.0, 0.0, 13.25]
+    bbox_min_in: [0.0, 0.0, 0.0]
+    bbox_max_in: [0.0, 0.0, 0.0]
+    explode_offset_in: [5.5, 0.0, 1.5]
+    bevel_in: 0.04
+    notes: Vertical center slats (1 Left, 1 Right); 7.4° outward X flare, 0° Y splay.
+
+  - part_id: slat_inner_quad
+    label: Splayed Slat — Pattern B (Inner Fan)
+    subassembly: slat_fans
+    species: hard_maple
+    nominal_stock: "1/2"
+    length_in: 24.15
+    width_in: 1.0
+    thickness_in: 0.5
+    grain_axis: Z
+    quantity: 4
+    center_in: [0.0, 0.0, 13.25]
+    bbox_min_in: [0.0, 0.0, 0.0]
+    bbox_max_in: [0.0, 0.0, 0.0]
+    explode_offset_in: [5.5, 0.0, 1.5]
+    bevel_in: 0.04
+    notes: Inner fanned slats (2 Left, 2 Right); Y offsets ±1.20" base to ±3.00" top.
+
+  - part_id: slat_outer_quad
+    label: Splayed Slat — Pattern C (Outer Fan)
+    subassembly: slat_fans
+    species: hard_maple
+    nominal_stock: "1/2"
+    length_in: 24.50
+    width_in: 1.0
+    thickness_in: 0.5
+    grain_axis: Z
+    quantity: 4
+    center_in: [0.0, 0.0, 13.25]
+    bbox_min_in: [0.0, 0.0, 0.0]
+    bbox_max_in: [0.0, 0.0, 0.0]
+    explode_offset_in: [5.5, 0.0, 1.5]
+    bevel_in: 0.04
+    notes: Outer fanned slats (2 Left, 2 Right); Y offsets ±2.40" base to ±6.00" top.
+
+  - part_id: top_spline_keys
+    label: Top-Edge Contrast Spline Keys
+    subassembly: slat_fans
+    species: hard_maple
+    nominal_stock: "1/2"
+    length_in: 1.45
+    width_in: 0.50
+    thickness_in: 0.50
+    grain_axis: X
+    quantity: 10
+    center_in: [0.0, 0.0, 24.75]
+    bbox_min_in: [0.0, 0.0, 0.0]
+    bbox_max_in: [0.0, 0.0, 0.0]
+    explode_offset_in: [5.5, 0.0, 3.2]
+    bevel_in: 0.03
+    notes: Bridged 0.50"-wide maple spline keys matching the 0.50" slat profile flush at the walnut top rim.
+
+joints:
+  - joint_id: j_stretcher_front_left
+    joint_type: dowel
+    part_a: runner_left
+    part_b: stretcher_front
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Twin 3/8" x 1-1/2" fluted birch dowels prevent stretcher twist during clamping.
+
+  - joint_id: j_stretcher_front_right
+    joint_type: dowel
+    part_a: runner_right
+    part_b: stretcher_front
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Twin 3/8" x 1-1/2" fluted birch dowels into right walnut runner.
+
+  - joint_id: j_stretcher_back_left
+    joint_type: dowel
+    part_a: runner_left
+    part_b: stretcher_back
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Twin 3/8" x 1-1/2" fluted birch dowels into left walnut runner.
+
+  - joint_id: j_stretcher_back_right
+    joint_type: dowel
+    part_a: runner_right
+    part_b: stretcher_back
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Twin 3/8" x 1-1/2" fluted birch dowels into right walnut runner.
+
+  - joint_id: j_slats_to_runners
+    joint_type: stopped_dado
+    part_a: runner_left
+    part_b: slat_center_pair
+    clearance_in: 0.010
+    depth_in: 0.625
+    notes: 5 angled stopped mortises/dadoes per runner self-index slat splay angles.
+
+  - joint_id: j_slats_to_top
+    joint_type: through_spline_notch
+    part_a: top_panel
+    part_b: top_spline_keys
+    clearance_in: 0.008
+    depth_in: 1.250
+    notes: Stepped edge spline notches lock all 10 slats flush to top & rim faces.
+
+hardware:
+  - name: Fluted Hardwood Dowel Pins
+    spec_detail: 3/8" dia x 1-1/2" birch dowels (2 per stretcher end + 10 top spline pins)
+    quantity: 18
+  - name: Non-Slip Felt Floor Glides
+    spec_detail: 3/4" heavy-duty adhesive felt pads under front/rear runner pads
+    quantity: 4
+  - name: Hardwax Oil Wood Finish
+    spec_detail: Clear satin Rubio Monocoat Pure 2C (preserves maple/walnut contrast)
+    quantity: 1
+
+assembly_steps:
+  - step_number: 1
+    title: Mill Stock & Cut Symmetry-Grouped Slats
+    description: >-
+      Surface walnut top to 1.00", walnut runners to 1.75", maple stretchers to
+      0.75", and rip maple slats to 0.50" x 1.00". Gang-cut Pattern A (x2),
+      Pattern B (x4), and Pattern C (x4) slats using stop blocks for identical
+      symmetry.
+  - step_number: 2
+    title: Route Self-Registering Top Notches & Runner Stopped Mortises
+    description: >-
+      Using a simple 5-slot indexing template, route the 5 stepped spline
+      notches on both 18" edges of the walnut top, and machine the 5 matching
+      angled stopped pockets in the top face of each walnut runner foot.
+  - step_number: 3
+    title: Glue Up Twin Base Sub-Assembly Flat on Bench
+    description: >-
+      Glue the front and back maple stretchers between the left and right
+      walnut arched runners using twin 3/8" dowels at each joint. Check
+      diagonals for square on a flat reference table.
+  - step_number: 4
+    title: Dry-Fit & Glue Fanned Slat Sub-Assemblies
+    description: >-
+      Seat the 5 left and 5 right maple slats into the runner pockets first,
+      lower the notched walnut tabletop onto the 10 slat tops—every slat
+      automatically snaps to its exact compound splay angle—and tap in the 10
+      bridged maple top spline keys.
+  - step_number: 5
+    title: Flush-Trim Splines, Break Edges & Apply Hardwax Oil
+    description: >-
+      Flush-trim the maple top/edge splines with a Japanese pull saw, ease all
+      exposed edges to a 1/16"–1/8" roundover, sand to 220 grit, and buff on
+      clear satin hardwax oil.

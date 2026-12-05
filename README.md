@@ -18,6 +18,18 @@ Built to power real workshop builds featured on **[jonahkadoko.com](https://jona
 
 ---
 
+## Featured Build — Pilot #1: Walnut & Hard Maple Splayed-Slat Side Table
+
+| Studio Hero Render (Cycles) | Exploded DFA Joinery View |
+|---|---|
+| ![Studio Hero Render](renders/splayed_c_table/studio_hero.png) | ![Exploded DFA View](renders/splayed_c_table/exploded_dfa.png) |
+
+- **Parametric Spec & Blender 5.3 Generator**: [`models/splayed_c_table/spec.yaml`](models/splayed_c_table/spec.yaml) · [`models/splayed_c_table/build.py`](models/splayed_c_table/build.py)
+- **3D CAD Assembly (`.blend`)**: [`models/splayed_c_table/splayed_c_table.blend`](models/splayed_c_table/splayed_c_table.blend)
+- **Shop Cut List, BOM & Assembly Sequence**: [`plans/splayed_c_table/cut_list.md`](plans/splayed_c_table/cut_list.md) · [`plans/splayed_c_table/bom.csv`](plans/splayed_c_table/bom.csv)
+
+---
+
 ## Repository Structure
 
 ```text
