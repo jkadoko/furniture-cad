@@ -18,7 +18,9 @@ Built to power real workshop builds featured on **[jonahkadoko.com](https://jona
 
 ---
 
-## Featured Build — Pilot #1: Walnut & Hard Maple Splayed-Slat Side Table
+## Featured Builds
+
+### 1. Walnut & Hard Maple Splayed-Slat Side Table (`splayed_c_table`)
 
 | Studio Hero Render (Cycles) | Exploded DFA Joinery View |
 |---|---|
@@ -27,6 +29,16 @@ Built to power real workshop builds featured on **[jonahkadoko.com](https://jona
 - **Parametric Spec & Blender 5.3 Generator**: [`models/splayed_c_table/spec.yaml`](models/splayed_c_table/spec.yaml) · [`models/splayed_c_table/build.py`](models/splayed_c_table/build.py)
 - **3D CAD Assembly (`.blend`)**: [`models/splayed_c_table/splayed_c_table.blend`](models/splayed_c_table/splayed_c_table.blend)
 - **Shop Cut List, BOM & Assembly Sequence**: [`plans/splayed_c_table/cut_list.md`](plans/splayed_c_table/cut_list.md) · [`plans/splayed_c_table/bom.csv`](plans/splayed_c_table/bom.csv)
+
+### 2. Smoked Walnut Stacked-Slat Pedestal Dining Table (`slatted_pedestal_dining_table`)
+
+| Studio Hero Render (Cycles) | Exploded DFA Joinery View |
+|---|---|
+| ![Dining Table Studio Render](renders/slatted_pedestal_dining_table/studio_hero.png) | ![Dining Table Exploded DFA View](renders/slatted_pedestal_dining_table/exploded_dfa.png) |
+
+- **Parametric Spec & Blender 5.3 Generator**: [`models/slatted_pedestal_dining_table/spec.yaml`](models/slatted_pedestal_dining_table/spec.yaml) · [`models/slatted_pedestal_dining_table/build.py`](models/slatted_pedestal_dining_table/build.py)
+- **3D CAD Assembly (`.blend`)**: [`models/slatted_pedestal_dining_table/slatted_pedestal_dining_table.blend`](models/slatted_pedestal_dining_table/slatted_pedestal_dining_table.blend)
+- **Shop Cut List, BOM & Assembly Sequence**: [`plans/slatted_pedestal_dining_table/cut_list.md`](plans/slatted_pedestal_dining_table/cut_list.md) · [`plans/slatted_pedestal_dining_table/bom.csv`](plans/slatted_pedestal_dining_table/bom.csv)
 
 ---
 

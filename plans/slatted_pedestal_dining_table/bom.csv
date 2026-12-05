@@ -1,0 +1,10 @@
+part_id,label,subassembly,species,nominal_stock,quantity,length_in,width_in,thickness_in,grain_axis,est_board_feet_with_waste,notes
+top_planks,Tabletop Solid Plank Boards,tabletop,smoked_walnut,5/4,6,84.000,6.667,1.000,X,33.543,"6 edge-glued 5/4 walnut planks registered flat with 3/8"" dowels (84"" x 40"" panel)."
+rim_long,Build-Down Perimeter Rim — Long Sides,tabletop,smoked_walnut,6/4,2,84.000,3.000,1.250,X,6.037,"Mitered front/rear build-down rails glued parallel to plank grain (2.25"" combined edge)."
+rim_end,Build-Down Perimeter Rim — Cross-Grain Ends,tabletop,smoked_walnut,6/4,2,40.000,3.000,1.250,Y,2.875,Mitered end build-down rails fastened via figure-8 clips + splined corner miters.
+stiffener_battens,Underside Anti-Cupping Battens,tabletop,smoked_walnut,4/4,2,33.500,3.000,0.750,Y,1.605,"Twin cross-grain battens between pedestals using elongated 1/4""-20 bolt slots."
+core_side_panels,Pre-Dadoed Pedestal Core — Wide Walls,pedestals,ebonized_walnut_ply,3/4_ply,4,27.750,21.500,0.750,Z,0.000,"Gang-dadoed across full sheet width (14 grooves @ 1.973"" pitch, 0.25"" deep) prior to ripping."
+core_end_panels,Pre-Dadoed Pedestal Core — Narrow Walls,pedestals,ebonized_walnut_ply,3/4_ply,4,27.750,8.000,0.750,Z,0.000,Narrow core walls ripped from the same pre-dadoed sheet for automatic wrap-around alignment.
+core_flange_plates,Pedestal Knockdown Top & Plinth Plates,pedestals,ebonized_walnut_ply,3/4_ply,4,20.000,8.000,0.750,Y,0.000,2 upper knockdown bolt plates (4 elongated bolt slots each) + 2 lower floor plinth plates.
+louver_long,Stacked Horizontal Louver Slat — Long Face,louvers,smoked_walnut,5/4,56,24.000,1.500,1.000,Y,20.125,"14 tiers x 2 faces x 2 pedestals; 45° mitered ends, seats 0.25"" into core dado (1.25"" proud)."
+louver_short,Stacked Horizontal Louver Slat — End Face,louvers,smoked_walnut,5/4,56,12.000,1.500,1.000,X,10.062,14 tiers x 2 ends x 2 pedestals; 45° mitered ends completing each wrap-around louver ring.

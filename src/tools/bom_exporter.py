@@ -30,6 +30,7 @@ def render_cut_list_markdown(spec: PieceSpec, waste_factor: float = 0.15) -> str
         defaultdict(list)
     )
     species_bf: dict[tuple[str, str], float] = defaultdict(float)
+    sheet_sqft: dict[tuple[str, str], float] = defaultdict(float)
 
     for part in spec.parts:
         key = (
@@ -44,15 +45,24 @@ def render_cut_list_markdown(spec: PieceSpec, waste_factor: float = 0.15) -> str
         for _ in range(part.quantity):
             grouped[key].append(part.part_id)
 
-        bf = compute_board_feet(
-            length_in=part.length_in,
-            width_in=part.width_in,
-            nominal_stock=part.nominal_stock,
-            quantity=part.quantity,
-            waste_factor=waste_factor,
-        )
-        if bf > 0.0:
-            species_bf[(part.species, part.nominal_stock)] += bf
+        profile = STANDARD_STOCK[part.nominal_stock]
+        if profile.is_sheet_good:
+            area = (
+                (part.length_in * part.width_in) / 144.0 * float(part.quantity)
+            )
+            sheet_sqft[(part.species, part.nominal_stock)] += area * (
+                1.0 + waste_factor
+            )
+        else:
+            bf = compute_board_feet(
+                length_in=part.length_in,
+                width_in=part.width_in,
+                nominal_stock=part.nominal_stock,
+                quantity=part.quantity,
+                waste_factor=waste_factor,
+            )
+            if bf > 0.0:
+                species_bf[(part.species, part.nominal_stock)] += bf
 
     lines.extend(
         [
@@ -106,6 +116,24 @@ def render_cut_list_markdown(spec: PieceSpec, waste_factor: float = 0.15) -> str
             f"| {pretty_species} | `{stock}` | {rough_t:.2f} | "
             f"**{total_bf:.2f} bd ft** |"
         )
+
+    if sheet_sqft:
+        lines.extend(
+            [
+                "",
+                "### Sheet Goods Summary (4' × 8' = 32 sq ft Panels)",
+                "",
+                "| Material | Stock | Area w/ Waste (sq ft) | 4'×8' Sheets |",
+                "|---|---|---:|---:|",
+            ]
+        )
+        for (species, stock), area_ft2 in sorted(sheet_sqft.items()):
+            sheets = max(1, int((area_ft2 + 31.999) // 32.0))
+            pretty_species = species.replace("_", " ").title()
+            lines.append(
+                f"| {pretty_species} | `{stock}` | {area_ft2:.1f} sq ft | "
+                f"**{sheets} sheet(s)** |"
+            )
 
     if spec.hardware:
         lines.extend(

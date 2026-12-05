@@ -11,6 +11,22 @@ SPECIES_PALETTES: dict[str, dict[str, Any]] = {
         "bump_distance": 0.0007,
         "ring_scale": 4.0,
     },
+    "smoked_walnut": {
+        "dark": (0.010, 0.005, 0.003, 1.0),
+        "mid": (0.032, 0.016, 0.008, 1.0),
+        "light": (0.068, 0.035, 0.017, 1.0),
+        "roughness": 0.26,
+        "bump_distance": 0.00065,
+        "ring_scale": 4.4,
+    },
+    "ebonized_walnut_ply": {
+        "dark": (0.006, 0.004, 0.003, 1.0),
+        "mid": (0.015, 0.009, 0.005, 1.0),
+        "light": (0.026, 0.015, 0.009, 1.0),
+        "roughness": 0.46,
+        "bump_distance": 0.0003,
+        "ring_scale": 5.0,
+    },
     "hard_maple": {
         "dark": (0.480, 0.330, 0.175, 1.0),
         "mid": (0.680, 0.520, 0.315, 1.0),

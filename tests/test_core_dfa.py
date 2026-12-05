@@ -246,10 +246,20 @@ def test_cut_list_and_bom_export(tmp_path: Path) -> None:
 
 
 def test_pilot_splayed_c_table_spec_validates() -> None:
-    """When models/splayed_c_table/spec.yaml exists, it passes DFA checks."""
+    """models/splayed_c_table/spec.yaml passes all DFA and stock checks."""
     spec_path = Path("models/splayed_c_table/spec.yaml")
-    if not spec_path.exists():
-        pytest.skip("Pilot spec not authored yet.")
+    assert spec_path.exists()
     spec = load_piece_spec(spec_path)
     report = validate_assembly_dfa(spec)
     assert report.is_valid, report.errors
+
+
+def test_piece2_slatted_pedestal_dining_table_validates() -> None:
+    """models/slatted_pedestal_dining_table/spec.yaml passes DFA checks."""
+    spec_path = Path("models/slatted_pedestal_dining_table/spec.yaml")
+    assert spec_path.exists(), "Dining table spec.yaml must exist"
+    spec = load_piece_spec(spec_path)
+    report = validate_assembly_dfa(spec)
+    assert report.is_valid, report.errors
+    assert not report.warnings, report.warnings
+    assert spec.overall_in == pytest.approx((84.0, 40.0, 30.0))

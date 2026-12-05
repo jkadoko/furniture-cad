@@ -123,6 +123,7 @@ def build_studio_environment(
     camera_loc_m: tuple[float, float, float] = (1.18, -1.42, 0.96),
     focal_length_mm: float = 52.0,
     include_floor: bool = True,
+    scale_factor: float = 1.0,
 ) -> Any:
     """Create warm architectural studio lighting, backdrop, and camera."""
     scene = bpy_mod.context.scene
@@ -147,11 +148,11 @@ def build_studio_environment(
         import bmesh as _bm
 
         bm = _bm.new()
-        half_w = 5.5
-        front_y = -4.5
-        curve_start_y = 1.6
-        radius = 1.6
-        wall_top_z = 4.2
+        half_w = 5.5 * scale_factor
+        front_y = -4.5 * scale_factor
+        curve_start_y = 1.6 * scale_factor
+        radius = 1.6 * scale_factor
+        wall_top_z = 4.2 * scale_factor
 
         profile_yz: list[tuple[float, float]] = [(front_y, 0.0), (curve_start_y, 0.0)]
         for step in range(1, 13):
@@ -178,8 +179,9 @@ def build_studio_environment(
         floor = bpy_mod.data.objects.new("Studio_Cyclorama", cyc_mesh)
         _link_only_to_studio(floor)
 
-        # Rotate cyclorama +40° around Z so diagonal camera sees smooth wall.
-        floor.rotation_euler = (0.0, 0.0, math.radians(40.0))
+        # Rotate cyclorama around Z so diagonal camera sees smooth wall.
+        cam_angle = math.atan2(camera_loc_m[0], -camera_loc_m[1])
+        floor.rotation_euler = (0.0, 0.0, cam_angle)
 
         floor_mat = bpy_mod.data.materials.new("Studio_Floor_Mat")
         floor_mat.use_nodes = True
@@ -214,25 +216,26 @@ def build_studio_environment(
         track.up_axis = "UP_Y"
         return light_obj
 
+    s2 = scale_factor * scale_factor
     _add_tracked_area_light(
         "Key_Softbox",
-        loc=(-1.35, -1.55, 1.85),
-        energy=135.0,
-        size=1.4,
+        loc=(-1.35 * scale_factor, -1.55 * scale_factor, 1.85 * scale_factor),
+        energy=135.0 * s2,
+        size=1.4 * scale_factor,
         color=(1.0, 0.96, 0.91),
     )
     _add_tracked_area_light(
         "Fill_Softbox",
-        loc=(1.75, -1.10, 1.30),
-        energy=55.0,
-        size=1.8,
+        loc=(1.75 * scale_factor, -1.10 * scale_factor, 1.30 * scale_factor),
+        energy=55.0 * s2,
+        size=1.8 * scale_factor,
         color=(0.93, 0.96, 1.0),
     )
     _add_tracked_area_light(
         "Rim_Backlight",
-        loc=(0.25, 1.65, 1.75),
-        energy=85.0,
-        size=1.1,
+        loc=(0.25 * scale_factor, 1.65 * scale_factor, 1.75 * scale_factor),
+        energy=85.0 * s2,
+        size=1.1 * scale_factor,
         color=(1.0, 0.98, 0.94),
     )
 

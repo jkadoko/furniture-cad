@@ -1,0 +1,254 @@
+slug: slatted_pedestal_dining_table
+title: Smoked Walnut Stacked-Slat Pedestal Dining Table
+overall_in: [84.0, 40.0, 30.0]
+ergonomic_anchor: '30.0" standard dining table height; 84" x 40" seats 6–8 with 37" center knee span'
+description: >-
+  Architectural 6-to-8-person plank dining table inspired by showroom reference
+  PXL_20240518_193327996.jpg. Combines an edge-glued 5/4 Smoked Walnut 6-plank
+  top and 6/4 mitered build-down perimeter rim (delivering a bold 2.25" slab
+  profile at half the weight of solid 10/4 stock) over twin 14-tier horizontal
+  louvered pedestals. Pre-cutting all 14 horizontal 1/4"-deep indexing dadoes
+  across a single 3/4" ebonized plywood sheet before ripping the column walls
+  guarantees dead-parallel louver spacing with zero spacer blocks, while
+  1/4"-20 knockdown flanges and elongated cross-grain movement slots let the
+  entire table break down into 3 doorway-friendly components in 5 minutes.
+
+parts:
+  - part_id: top_planks
+    label: Tabletop Solid Plank Boards
+    subassembly: tabletop
+    species: smoked_walnut
+    nominal_stock: "5/4"
+    length_in: 84.0
+    width_in: 6.667
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 6
+    explode_offset_in: [0.0, 0.0, 15.0]
+    bevel_in: 0.04
+    notes: 6 edge-glued 5/4 walnut planks registered flat with 3/8" dowels (84" x 40" panel).
+
+  - part_id: rim_long
+    label: Build-Down Perimeter Rim — Long Sides
+    subassembly: tabletop
+    species: smoked_walnut
+    nominal_stock: "6/4"
+    length_in: 84.0
+    width_in: 3.0
+    thickness_in: 1.25
+    grain_axis: X
+    quantity: 2
+    explode_offset_in: [0.0, 0.0, 9.5]
+    bevel_in: 0.06
+    notes: Mitered front/rear build-down rails glued parallel to plank grain (2.25" combined edge).
+
+  - part_id: rim_end
+    label: Build-Down Perimeter Rim — Cross-Grain Ends
+    subassembly: tabletop
+    species: smoked_walnut
+    nominal_stock: "6/4"
+    length_in: 40.0
+    width_in: 3.0
+    thickness_in: 1.25
+    grain_axis: Y
+    quantity: 2
+    explode_offset_in: [0.0, 0.0, 9.5]
+    bevel_in: 0.06
+    notes: Mitered end build-down rails fastened via figure-8 clips + splined corner miters.
+
+  - part_id: stiffener_battens
+    label: Underside Anti-Cupping Battens
+    subassembly: tabletop
+    species: smoked_walnut
+    nominal_stock: "4/4"
+    length_in: 33.5
+    width_in: 3.0
+    thickness_in: 0.75
+    grain_axis: Y
+    quantity: 2
+    explode_offset_in: [0.0, 0.0, 7.5]
+    bevel_in: 0.05
+    notes: Twin cross-grain battens between pedestals using elongated 1/4"-20 bolt slots.
+
+  - part_id: core_side_panels
+    label: Pre-Dadoed Pedestal Core — Wide Walls
+    subassembly: pedestals
+    species: ebonized_walnut_ply
+    nominal_stock: "3/4_ply"
+    length_in: 27.75
+    width_in: 21.5
+    thickness_in: 0.75
+    grain_axis: Z
+    quantity: 4
+    explode_offset_in: [0.0, 0.0, 0.0]
+    bevel_in: 0.03
+    notes: Gang-dadoed across full sheet width (14 grooves @ 1.973" pitch, 0.25" deep) prior to ripping.
+
+  - part_id: core_end_panels
+    label: Pre-Dadoed Pedestal Core — Narrow Walls
+    subassembly: pedestals
+    species: ebonized_walnut_ply
+    nominal_stock: "3/4_ply"
+    length_in: 27.75
+    width_in: 8.0
+    thickness_in: 0.75
+    grain_axis: Z
+    quantity: 4
+    explode_offset_in: [0.0, 0.0, 0.0]
+    bevel_in: 0.03
+    notes: Narrow core walls ripped from the same pre-dadoed sheet for automatic wrap-around alignment.
+
+  - part_id: core_flange_plates
+    label: Pedestal Knockdown Top & Plinth Plates
+    subassembly: pedestals
+    species: ebonized_walnut_ply
+    nominal_stock: "3/4_ply"
+    length_in: 20.0
+    width_in: 8.0
+    thickness_in: 0.75
+    grain_axis: Y
+    quantity: 4
+    explode_offset_in: [0.0, 0.0, 4.0]
+    bevel_in: 0.03
+    notes: 2 upper knockdown bolt plates (4 elongated bolt slots each) + 2 lower floor plinth plates.
+
+  - part_id: louver_long
+    label: Stacked Horizontal Louver Slat — Long Face
+    subassembly: louvers
+    species: smoked_walnut
+    nominal_stock: "5/4"
+    length_in: 24.0
+    width_in: 1.5
+    thickness_in: 1.0
+    grain_axis: Y
+    quantity: 56
+    explode_offset_in: [0.0, 6.0, 0.0]
+    bevel_in: 0.04
+    notes: 14 tiers x 2 faces x 2 pedestals; 45° mitered ends, seats 0.25" into core dado (1.25" proud).
+
+  - part_id: louver_short
+    label: Stacked Horizontal Louver Slat — End Face
+    subassembly: louvers
+    species: smoked_walnut
+    nominal_stock: "5/4"
+    length_in: 12.0
+    width_in: 1.5
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 56
+    explode_offset_in: [6.0, 0.0, 0.0]
+    bevel_in: 0.04
+    notes: 14 tiers x 2 ends x 2 pedestals; 45° mitered ends completing each wrap-around louver ring.
+
+joints:
+  - joint_id: j_plank_alignment_dowels
+    joint_type: dowel
+    part_a: top_planks
+    part_b: top_planks
+    clearance_in: 0.008
+    depth_in: 0.75
+    notes: 3/8" x 1-1/2" birch dowels every 14" along plank seams keep the 84" x 40" glue-up flush.
+
+  - joint_id: j_rim_cross_grain_clips
+    joint_type: figure_8_clip
+    part_a: top_planks
+    part_b: rim_end
+    clearance_in: 0.015
+    depth_in: 0.188
+    notes: Heavy-gauge steel figure-8 fasteners allow ±3/16" seasonal cross-grain tabletop expansion.
+
+  - joint_id: j_batten_sliding_bolts
+    joint_type: threaded_insert
+    part_a: top_planks
+    part_b: stiffener_battens
+    clearance_in: 0.015
+    depth_in: 0.50
+    notes: 1/4"-20 brass threaded inserts in underside of planks with 5/8" elongated slots in battens.
+
+  - joint_id: j_pedestal_knockdown_bolts
+    joint_type: threaded_insert
+    part_a: top_planks
+    part_b: core_flange_plates
+    clearance_in: 0.015
+    depth_in: 0.625
+    notes: 8 x 1/4"-20 hex bolts + fender washers in slotted top flanges detach tabletop in <5 min.
+
+  - joint_id: j_core_rabbet_pocket
+    joint_type: rabbet
+    part_a: core_side_panels
+    part_b: core_end_panels
+    clearance_in: 0.010
+    depth_in: 0.375
+    notes: Locking 3/8" edge rabbets + interior pocket screws square the structural core columns.
+
+  - joint_id: j_louvers_side_dado
+    joint_type: through_dado
+    part_a: core_side_panels
+    part_b: louver_long
+    clearance_in: 0.010
+    depth_in: 0.250
+    notes: 14 gang-cut horizontal 1/4" dadoes auto-space and level every long louver without spacers.
+
+  - joint_id: j_louvers_end_dado
+    joint_type: through_dado
+    part_a: core_end_panels
+    part_b: louver_short
+    clearance_in: 0.010
+    depth_in: 0.250
+    notes: Matching wrap-around 1/4" dadoes register all narrow-end louvers flush at the 45° miters.
+
+hardware:
+  - name: Brass Threaded Wood Inserts
+    spec_detail: 1/4"-20 x 13mm hex-drive threaded inserts (8 pedestal knockdown + 6 stiffener batten)
+    quantity: 14
+  - name: Knockdown Hex Bolts & Fender Washers
+    spec_detail: 1/4"-20 x 1-1/2" black-oxide button-head socket cap screws + 1-1/4" washers
+    quantity: 14
+  - name: Figure-8 Tabletop Movement Fasteners
+    spec_detail: '12-gauge steel figure-8 clips with #8 x 3/4" pan-head wood screws'
+    quantity: 12
+  - name: Fluted Birch Alignment Dowels
+    spec_detail: 3/8" dia x 1-1/2" fluted hardwood dowels for 6-plank panel glue-up
+    quantity: 25
+  - name: Pocket-Hole Carcass Screws
+    spec_detail: 1-1/4" coarse washer-head pocket screws (hidden inside hollow pedestal cores)
+    quantity: 32
+  - name: Heavy-Duty Leveling Glides
+    spec_detail: Low-profile 3/8"-16 T-nut swivel felt glides recessed into bottom plinths
+    quantity: 8
+
+assembly_steps:
+  - step_number: 1
+    title: Gang-Dado Pedestal Core Sheet Before Ripping
+    description: >-
+      Crosscut a 3/4" ebonized plywood sheet to 27.75" length, cut all 14
+      horizontal 1.010"-wide x 1/4"-deep indexing dadoes across the full width
+      using a dado stack at 1.973" pitch, then rip the 4 wide walls (21.5") and
+      4 narrow walls (8.0"). Every groove wraps all 4 sides with zero cumulative
+      error.
+  - step_number: 2
+    title: Assemble Structural Pedestal Columns & Knockdown Flanges
+    description: >-
+      Glue and pocket-screw the rabbeted core boxes square around the upper
+      slotted knockdown flange plates and lower plinth plates (keeping fasteners
+      on the hollow interior).
+  - step_number: 3
+    title: Batch-Miter & Seat the 28 Horizontal Louver Tiers
+    description: >-
+      Mill 5/4 Smoked Walnut strips to 1.00" x 1.50" and batch-cut 56 long
+      (24.0") and 56 short (12.0") 45°-mitered louvers against a stop block.
+      Apply glue in the 1/4" core dadoes and band-clamp 3–4 rings at a time—each
+      ring self-indexes vertically.
+  - step_number: 4
+    title: Glue Up 6-Plank Top & Attach Build-Down Perimeter Rim
+    description: >-
+      Edge-glue the six 5/4 x 6.67" x 84" Smoked Walnut planks using 3/8"
+      alignment dowels. Glue the long 6/4 build-down rails directly along the
+      front/rear edges, fasten the cross-grain end rails via figure-8 movement
+      clips, and bolt on the two slotted underside stiffener battens.
+  - step_number: 5
+    title: Install Threaded Inserts & Bolt Top to Pedestals On-Site
+    description: >-
+      Finish the tabletop and pedestals separately with espresso-tinted satin
+      hardwax oil, carry the 3 sub-assemblies into the dining room, and thread
+      the eight 1/4"-20 knockdown bolts up through the slotted pedestal flanges.
