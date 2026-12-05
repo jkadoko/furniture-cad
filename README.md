@@ -30,6 +30,16 @@ Built to complement physical custom furniture builds featured on **[jonahkadoko.
 - **Materials Estimate**: `4.91 bd ft` Black Walnut (`5/4`, `8/4` w/ `15%` waste) + `1.82 bd ft` Hard Maple (`1/2"`, `4/4`) (`25` discrete solid parts).
 - **Artifacts**: [`spec.yaml`](models/splayed_c_table/spec.yaml) · [`build.py`](models/splayed_c_table/build.py) · [`.blend` CAD](models/splayed_c_table/splayed_c_table.blend) · [`cut_list.md`](plans/splayed_c_table/cut_list.md) · [`bom.csv`](plans/splayed_c_table/bom.csv)
 
+### 3. Whitewashed Cerused Ash Mitered 4-Door Credenza (`68" × 18" × 34"`)
+
+| Studio Cycles Hero Render | Exploded DFA Carcass, Spline & Hardware View |
+|---|---|
+| ![Credenza Studio Render](renders/mitered_4door_credenza/studio_hero.png) | ![Credenza Exploded DFA View](renders/mitered_4door_credenza/exploded_dfa.png) |
+
+- **DFA Engineering**: Eliminates awkward 3D miter glue-ups by squaring an internal stopped-dado `3/4"` ash plywood carcass with a rabbeted `1/4"` back panel first, clamping the `14°`-beveled `5/4` front picture frame flat on the bench with `1/4"` miter splines and `3/8"` dowels, and hanging all 4 grain-matched flush-inset doors (`3/32"` reveals) on 6-way screwdriver-adjustable `35mm` concealed Euro hinges with open-frame brushed-nickel pulls.
+- **Materials Estimate**: `9.54 bd ft` Whitewashed Ash (`5/4`, `8/4` w/ `15%` waste) + `2 sheets` `3/4"` Ash Ply + `1 sheet` `1/4"` Ash Ply (`65` discrete solid parts).
+- **Artifacts**: [`spec.yaml`](models/mitered_4door_credenza/spec.yaml) · [`build.py`](models/mitered_4door_credenza/build.py) · [`.blend` CAD](models/mitered_4door_credenza/mitered_4door_credenza.blend) · [`cut_list.md`](plans/mitered_4door_credenza/cut_list.md) · [`bom.csv`](plans/mitered_4door_credenza/bom.csv)
+
 ---
 
 ## How the Modeling Pipeline Works
@@ -106,6 +116,7 @@ furniture-cad/
 # 4. Rebuild .blend CAD & re-render Cycles Studio + Exploded DFA views
 & "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" --factory-startup --background --python models\splayed_c_table\build.py -- --mode all --samples 48
 & "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" --factory-startup --background --python models\slatted_pedestal_dining_table\build.py -- --mode all --samples 48
+& "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" --factory-startup --background --python models\mitered_4door_credenza\build.py -- --mode all --samples 48
 ```
 
 ### Project Tracking & Documentation

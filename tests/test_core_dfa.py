@@ -263,3 +263,14 @@ def test_piece2_slatted_pedestal_dining_table_validates() -> None:
     assert report.is_valid, report.errors
     assert not report.warnings, report.warnings
     assert spec.overall_in == pytest.approx((84.0, 40.0, 30.0))
+
+
+def test_piece3_mitered_4door_credenza_validates() -> None:
+    """models/mitered_4door_credenza/spec.yaml passes DFA checks."""
+    spec_path = Path("models/mitered_4door_credenza/spec.yaml")
+    assert spec_path.exists(), "Credenza spec.yaml must exist"
+    spec = load_piece_spec(spec_path)
+    report = validate_assembly_dfa(spec)
+    assert report.is_valid, report.errors
+    assert not report.warnings, report.warnings
+    assert spec.overall_in == pytest.approx((68.0, 18.0, 34.0))

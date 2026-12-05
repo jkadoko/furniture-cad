@@ -44,12 +44,12 @@ SPECIES_PALETTES: dict[str, dict[str, Any]] = {
         "ring_scale": 6.5,
     },
     "whitewashed_ash": {
-        "dark": (0.520, 0.495, 0.455, 1.0),
-        "mid": (0.685, 0.660, 0.615, 1.0),
-        "light": (0.805, 0.785, 0.745, 1.0),
-        "roughness": 0.38,
-        "bump_distance": 0.0005,
-        "ring_scale": 5.0,
+        "dark": (0.360, 0.342, 0.315, 1.0),
+        "mid": (0.585, 0.568, 0.538, 1.0),
+        "light": (0.765, 0.752, 0.725, 1.0),
+        "roughness": 0.36,
+        "bump_distance": 0.00085,
+        "ring_scale": 5.8,
     },
 }
 

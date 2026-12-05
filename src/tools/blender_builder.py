@@ -124,6 +124,12 @@ def build_studio_environment(
     focal_length_mm: float = 52.0,
     include_floor: bool = True,
     scale_factor: float = 1.0,
+    backdrop_color: tuple[float, float, float, float] = (
+        0.76,
+        0.74,
+        0.71,
+        1.0,
+    ),
 ) -> Any:
     """Create warm architectural studio lighting, backdrop, and camera."""
     scene = bpy_mod.context.scene
@@ -187,7 +193,7 @@ def build_studio_environment(
         floor_mat.use_nodes = True
         nodes = floor_mat.node_tree.nodes
         bsdf = next(n for n in nodes if n.type == "BSDF_PRINCIPLED")
-        bsdf.inputs["Base Color"].default_value = (0.76, 0.74, 0.71, 1.0)
+        bsdf.inputs["Base Color"].default_value = backdrop_color
         bsdf.inputs["Roughness"].default_value = 0.78
         floor.data.materials.append(floor_mat)
 

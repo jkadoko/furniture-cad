@@ -1,0 +1,311 @@
+slug: mitered_4door_credenza
+title: Whitewashed Cerused Ash Mitered 4-Door Credenza
+overall_in: [68.0, 18.0, 34.0]
+ergonomic_anchor: '34.0" dining buffet / media console height (standard 32"–36"); 18.0" slim hallway/dining depth'
+description: >-
+  Contemporary 4-door buffet and media credenza inspired by showroom reference
+  PXL_20250208_190808982.jpg. Features a beveled 5/4 Whitewashed Cerused Ash
+  picture-frame mitered front with integrated corner post legs (3.25" floor
+  clearance), recessed-panel top and ends, four vertical-grain flush-inset doors
+  with uniform 3/32" reveals, and four tall brushed-nickel open-frame
+  rectangular pulls that frame the cerused ash grain underneath. Designed for
+  solo-shop assembly by squaring an internal dadoed 3/4" ash plywood carcass
+  via a rabbeted 1/4" back panel first, clamping the splined mitered face frame
+  flat on the bench, and hanging the doors on 6-way adjustable 35mm concealed
+  Euro inset hinges.
+
+parts:
+  - part_id: face_top_rail
+    label: Beveled Mitered Front Top Rail
+    subassembly: face_frame
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 68.0
+    width_in: 2.25
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 1
+    explode_offset_in: [0.0, -7.5, 2.0]
+    bevel_in: 0.04
+    notes: 45° mitered ends with 1/4" blind spline slots and 14° inward picture-frame bevel.
+
+  - part_id: face_leg_stiles
+    label: Beveled Mitered Front Leg Stiles
+    subassembly: face_frame
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 34.0
+    width_in: 2.25
+    thickness_in: 1.0
+    grain_axis: Z
+    quantity: 2
+    explode_offset_in: [0.0, -7.5, 0.0]
+    bevel_in: 0.04
+    notes: Full-height corner leg stiles; 45° mitered top, 14° inner bevel along door opening.
+
+  - part_id: face_bottom_rail
+    label: Front Lower Apron Rail
+    subassembly: face_frame
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 63.5
+    width_in: 1.5
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 1
+    explode_offset_in: [0.0, -7.5, -1.5]
+    bevel_in: 0.04
+    notes: Joined between front leg stiles via twin 3/8" dowels; leaves 3.25" floor clearance.
+
+  - part_id: rear_leg_posts
+    label: Rear Corner Leg Posts
+    subassembly: side_frames
+    species: whitewashed_ash
+    nominal_stock: "8/4"
+    length_in: 34.0
+    width_in: 2.0
+    thickness_in: 1.75
+    grain_axis: Z
+    quantity: 2
+    explode_offset_in: [6.0, 0.0, 0.0]
+    bevel_in: 0.05
+    notes: Structural 8/4 rear leg posts rabbeted to receive carcass sides and back panel.
+
+  - part_id: top_frame_rear
+    label: Top Perimeter Frame — Rear Rail
+    subassembly: top_frame
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 68.0
+    width_in: 2.0
+    thickness_in: 1.0
+    grain_axis: X
+    quantity: 1
+    explode_offset_in: [0.0, 0.0, 6.5]
+    bevel_in: 0.04
+    notes: Mitered rear top rim framing the 3/16"-recessed top panel.
+
+  - part_id: top_frame_ends
+    label: Top Perimeter Frame — Mitered Ends
+    subassembly: top_frame
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 18.0
+    width_in: 2.25
+    thickness_in: 1.0
+    grain_axis: Y
+    quantity: 2
+    explode_offset_in: [0.0, 0.0, 6.5]
+    bevel_in: 0.04
+    notes: Waterfall-look mitered top end rails bridged to front stiles and rear posts.
+
+  - part_id: side_frame_rails
+    label: End Frame Upper & Lower Rails
+    subassembly: side_frames
+    species: whitewashed_ash
+    nominal_stock: "5/4"
+    length_in: 15.0
+    width_in: 2.0
+    thickness_in: 1.0
+    grain_axis: Y
+    quantity: 4
+    explode_offset_in: [6.0, 0.0, 0.0]
+    bevel_in: 0.04
+    notes: 2 per side framing the 3/16"-recessed ash plywood end panels.
+
+  - part_id: carcass_decks
+    label: Carcass Recessed Top & Bottom Decks
+    subassembly: carcass
+    species: whitewashed_ash
+    nominal_stock: "3/4_ply"
+    length_in: 64.5
+    width_in: 16.25
+    thickness_in: 0.75
+    grain_axis: X
+    quantity: 2
+    explode_offset_in: [0.0, 0.0, 0.0]
+    bevel_in: 0.03
+    notes: Dimensionally stable 3/4" ash veneer plywood top & bottom decks with center dadoes.
+
+  - part_id: carcass_end_panels
+    label: Carcass Recessed End Panels
+    subassembly: carcass
+    species: whitewashed_ash
+    nominal_stock: "3/4_ply"
+    length_in: 29.25
+    width_in: 16.25
+    thickness_in: 0.75
+    grain_axis: Z
+    quantity: 2
+    explode_offset_in: [4.5, 0.0, 0.0]
+    bevel_in: 0.03
+    notes: Structural cabinet side walls showing a 3/16" architectural reveal on exterior ends.
+
+  - part_id: center_divider
+    label: Center Vertical Partition
+    subassembly: carcass
+    species: whitewashed_ash
+    nominal_stock: "3/4_ply"
+    length_in: 27.5
+    width_in: 15.75
+    thickness_in: 0.75
+    grain_axis: Z
+    quantity: 1
+    explode_offset_in: [0.0, 0.0, 0.0]
+    bevel_in: 0.03
+    notes: Stopped-dado center partition preventing mid-span sag and dividing the two 2-door bays.
+
+  - part_id: adjustable_shelves
+    label: Adjustable 32mm-System Interior Shelves
+    subassembly: interior
+    species: whitewashed_ash
+    nominal_stock: "3/4_ply"
+    length_in: 31.125
+    width_in: 14.75
+    thickness_in: 0.75
+    grain_axis: X
+    quantity: 2
+    explode_offset_in: [0.0, -4.5, 0.0]
+    bevel_in: 0.03
+    notes: Edge-banded 3/4" ash ply shelves (1 per double-door bay) on 5mm spoon pins.
+
+  - part_id: inset_doors
+    label: Flush-Inset Vertical-Grain Cabinet Doors
+    subassembly: doors
+    species: whitewashed_ash
+    nominal_stock: "3/4_ply"
+    length_in: 26.80
+    width_in: 15.75
+    thickness_in: 0.75
+    grain_axis: Z
+    quantity: 4
+    explode_offset_in: [0.0, -13.5, 0.0]
+    bevel_in: 0.04
+    notes: 4 grain-matched ash doors with hardwood edge banding and 35mm Euro hinge cup bores.
+
+  - part_id: squaring_back_panel
+    label: Rabbeted Auto-Squaring Back Panel
+    subassembly: carcass
+    species: whitewashed_ash
+    nominal_stock: "1/4_ply"
+    length_in: 64.5
+    width_in: 28.5
+    thickness_in: 0.25
+    grain_axis: X
+    quantity: 1
+    explode_offset_in: [0.0, 7.5, 0.0]
+    bevel_in: 0.02
+    notes: Seated into 3/8" x 1/4" rear perimeter rabbets to lock diagonals dead-square.
+
+joints:
+  - joint_id: j_face_miter_splines
+    joint_type: blind_spline
+    part_a: face_top_rail
+    part_b: face_leg_stiles
+    clearance_in: 0.008
+    depth_in: 0.50
+    notes: 1/4" ash splines align 45° picture-frame miters flat on the workbench during clamping.
+
+  - joint_id: j_face_bottom_dowels
+    joint_type: dowel
+    part_a: face_leg_stiles
+    part_b: face_bottom_rail
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Twin 3/8" fluted birch dowels per end register the 3.25" floor-clearance apron rail.
+
+  - joint_id: j_side_frame_dowels
+    joint_type: dowel
+    part_a: rear_leg_posts
+    part_b: side_frame_rails
+    clearance_in: 0.008
+    depth_in: 0.625
+    notes: Dowel-registered end rails tie front mitered stiles to rear 8/4 leg posts.
+
+  - joint_id: j_top_perimeter_miters
+    joint_type: blind_spline
+    part_a: top_frame_rear
+    part_b: top_frame_ends
+    clearance_in: 0.008
+    depth_in: 0.50
+    notes: Splined mitered top rim surrounds the recessed 3/4" top deck without cross-grain lock.
+
+  - joint_id: j_carcass_stopped_dadoes
+    joint_type: stopped_dado
+    part_a: carcass_decks
+    part_b: center_divider
+    clearance_in: 0.010
+    depth_in: 0.375
+    notes: 3/8"-deep stopped dadoes lock the center partition and end walls at exact bay widths.
+
+  - joint_id: j_carcass_face_pockets
+    joint_type: pocket_hole
+    part_a: carcass_decks
+    part_b: face_top_rail
+    clearance_in: 0.010
+    depth_in: 0.625
+    notes: Hidden interior pocket screws + alignment biscuits draw the pre-glued face frame tight.
+
+  - joint_id: j_back_squaring_rabbet
+    joint_type: rabbet
+    part_a: carcass_decks
+    part_b: squaring_back_panel
+    clearance_in: 0.015
+    depth_in: 0.250
+    notes: Rear perimeter rabbet squares the 68" cabinet box automatically before attaching trim.
+
+hardware:
+  - name: Open-Frame Rectangular Door Pulls
+    spec_detail: '3.75" W x 8.50" H brushed satin nickel rectangular ring pulls on 4 corner standoffs'
+    quantity: 4
+  - name: Concealed Inset Euro Cabinet Hinges
+    spec_detail: '35mm cup soft-close 110° full-inset hinges + clip-on 6-way adjustable mounting plates'
+    quantity: 8
+  - name: 32mm System Spoon Shelf Pins
+    spec_detail: '5mm brushed nickel L-bracket shelf supports with rubber anti-tip sleeves'
+    quantity: 8
+  - name: Fluted Birch Alignment Dowels & Splines
+    spec_detail: '3/8" x 1-1/2" fluted birch dowels + 1/4" x 1" ash miter splines'
+    quantity: 24
+  - name: Pocket-Hole & Back-Panel Screws
+    spec_detail: '1-1/4" fine-thread washer-head pocket screws (hardwood) + #6 x 5/8" back screws'
+    quantity: 48
+  - name: Recessed Foot Levelers
+    spec_detail: '5/16"-18 threaded T-nut felt leveling glides under all 4 corner leg posts'
+    quantity: 4
+
+assembly_steps:
+  - step_number: 1
+    title: Assemble & Auto-Square Internal 3/4" Plywood Carcass
+    description: >-
+      Route 3/8" stopped dadoes in the top and bottom 3/4" ash plywood decks,
+      drill 32mm-system shelf pin holes in the end panels and center divider,
+      glue up the box, and drop the 1/4" back panel into the rear rabbet to
+      force the 68" carcass dead-square.
+  - step_number: 2
+    title: Glue Beveled Mitered Face Frame Flat on Workbench
+    description: >-
+      Cut the 14° inward picture-frame bevel and 45° miters on the 5/4
+      Whitewashed Ash top rail and 34" leg stiles. Glue the face frame flat on
+      a reference table using 1/4" miter splines at the top corners and twin
+      3/8" dowels at the lower rail.
+  - step_number: 3
+    title: Attach Face Frame, End Frames, Rear Posts & Top Rim
+    description: >-
+      Join the pre-assembled front face frame, side rails, rear 8/4 corner leg
+      posts, and mitered top perimeter frame onto the squared inner carcass
+      using hidden interior pocket screws and alignment biscuits—preserving a
+      crisp 3/16" recessed panel reveal on the top and both ends.
+  - step_number: 4
+    title: Apply Cerused Whitewash Finish Before Hanging Hardware
+    description: >-
+      Lightly wire-brush the ash pores, apply warm grey base stain, wipe white
+      cerusing wax into the open ash grain on the carcass and four vertical-grain
+      doors, and seal with water-clear matte topcoat (non-yellowing).
+  - step_number: 5
+    title: Hang Inset Doors on 6-Way Euro Hinges & Mount Frame Pulls
+    description: >-
+      Bore 35mm hinge cups (2 per door), snap the 4 doors onto the clip-on
+      inset mounting plates, dial in uniform 3/32" (0.094") reveals in 3 minutes
+      with a screwdriver, drop in the 2 adjustable shelves, and bolt on the 4
+      brushed-nickel open-frame rectangular pulls.

@@ -1,0 +1,14 @@
+part_id,label,subassembly,species,nominal_stock,quantity,length_in,width_in,thickness_in,grain_axis,est_board_feet_with_waste,notes
+face_top_rail,Beveled Mitered Front Top Rail,face_frame,whitewashed_ash,5/4,1,68.000,2.250,1.000,X,1.527,"45° mitered ends with 1/4"" blind spline slots and 14° inward picture-frame bevel."
+face_leg_stiles,Beveled Mitered Front Leg Stiles,face_frame,whitewashed_ash,5/4,2,34.000,2.250,1.000,Z,1.527,"Full-height corner leg stiles; 45° mitered top, 14° inner bevel along door opening."
+face_bottom_rail,Front Lower Apron Rail,face_frame,whitewashed_ash,5/4,1,63.500,1.500,1.000,X,0.951,"Joined between front leg stiles via twin 3/8"" dowels; leaves 3.25"" floor clearance."
+rear_leg_posts,Rear Corner Leg Posts,side_frames,whitewashed_ash,8/4,2,34.000,2.000,1.750,Z,2.172,Structural 8/4 rear leg posts rabbeted to receive carcass sides and back panel.
+top_frame_rear,Top Perimeter Frame — Rear Rail,top_frame,whitewashed_ash,5/4,1,68.000,2.000,1.000,X,1.358,"Mitered rear top rim framing the 3/16""-recessed top panel."
+top_frame_ends,Top Perimeter Frame — Mitered Ends,top_frame,whitewashed_ash,5/4,2,18.000,2.250,1.000,Y,0.809,Waterfall-look mitered top end rails bridged to front stiles and rear posts.
+side_frame_rails,End Frame Upper & Lower Rails,side_frames,whitewashed_ash,5/4,4,15.000,2.000,1.000,Y,1.198,"2 per side framing the 3/16""-recessed ash plywood end panels."
+carcass_decks,Carcass Recessed Top & Bottom Decks,carcass,whitewashed_ash,3/4_ply,2,64.500,16.250,0.750,X,0.000,"Dimensionally stable 3/4"" ash veneer plywood top & bottom decks with center dadoes."
+carcass_end_panels,Carcass Recessed End Panels,carcass,whitewashed_ash,3/4_ply,2,29.250,16.250,0.750,Z,0.000,"Structural cabinet side walls showing a 3/16"" architectural reveal on exterior ends."
+center_divider,Center Vertical Partition,carcass,whitewashed_ash,3/4_ply,1,27.500,15.750,0.750,Z,0.000,Stopped-dado center partition preventing mid-span sag and dividing the two 2-door bays.
+adjustable_shelves,Adjustable 32mm-System Interior Shelves,interior,whitewashed_ash,3/4_ply,2,31.125,14.750,0.750,X,0.000,"Edge-banded 3/4"" ash ply shelves (1 per double-door bay) on 5mm spoon pins."
+inset_doors,Flush-Inset Vertical-Grain Cabinet Doors,doors,whitewashed_ash,3/4_ply,4,26.800,15.750,0.750,Z,0.000,4 grain-matched ash doors with hardwood edge banding and 35mm Euro hinge cup bores.
+squaring_back_panel,Rabbeted Auto-Squaring Back Panel,carcass,whitewashed_ash,1/4_ply,1,64.500,28.500,0.250,X,0.000,"Seated into 3/8"" x 1/4"" rear perimeter rabbets to lock diagonals dead-square."
