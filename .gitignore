@@ -1,0 +1,79 @@
+# --- Project Initializer & Public Repo Block ---
+# Reference Photos & Raw Local Data (protects EXIF/GPS & 3rd-party photos)
+data/*
+!data/.keep
+*.csv
+
+# Blender Backups & Render Temp Files
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+renders/tmp/
+models/tmp/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service_account.json
+
+# Databases & Vector Stores
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+chromadb/
+faiss_index/
+
+# Logs & Local Scratch Directories
+*.log
+logs/
+tests-local/
+docs-local/
+tool-results/
+
+# Executables & Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+*.spec
+.pytest_cache/
+.ruff_cache/
+
+# Node/JS
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS Generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+# -----------------------------------------------
