@@ -12,6 +12,7 @@ data/*
 *.blend@
 renders/tmp/
 models/tmp/
+models/*/ortho_projections.json
 
 # Secrets & Environment
 .env

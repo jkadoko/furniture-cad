@@ -18,7 +18,7 @@ Built to complement physical custom furniture builds featured on **[jonahkadoko.
 
 - **DFA Engineering**: Gang-cutting all **14 horizontal `1/4"` indexing dadoes** across one `3/4"` ebonized plywood sheet *before* ripping the column walls guarantees dead-parallel louver spacing across `112` mitered `5/4` Smoked Walnut slats with zero spacer blocks. A `5/4` 6-plank top + `6/4` mitered build-down rim delivers a `2.25"` slab profile at half the weight of `10/4` stock, while `1/4"-20` slotted knockdown flanges and figure-8 clips allow `±3/16"` seasonal cross-grain movement and 5-minute doorway disassembly.
 - **Materials Estimate**: `74.25 bd ft` Smoked Walnut (`4/4`, `5/4`, `6/4` w/ `15%` waste) + `2 sheets` `3/4"` Ebonized Walnut Ply (`136` discrete solid parts).
-- **Artifacts**: [`spec.yaml`](models/slatted_pedestal_dining_table/spec.yaml) · [`build.py`](models/slatted_pedestal_dining_table/build.py) · [`.blend` CAD](models/slatted_pedestal_dining_table/slatted_pedestal_dining_table.blend) · [`cut_list.md`](plans/slatted_pedestal_dining_table/cut_list.md) · [`bom.csv`](plans/slatted_pedestal_dining_table/bom.csv)
+- **Artifacts**: [`spec.yaml`](models/slatted_pedestal_dining_table/spec.yaml) · [`build.py`](models/slatted_pedestal_dining_table/build.py) · [`.blend` CAD](models/slatted_pedestal_dining_table/slatted_pedestal_dining_table.blend) · [`cut_list.md`](plans/slatted_pedestal_dining_table/cut_list.md) · [`bom.csv`](plans/slatted_pedestal_dining_table/bom.csv) · [`ortho_views.svg`](plans/slatted_pedestal_dining_table/ortho_views.svg) · [`cut_layout.svg`](plans/slatted_pedestal_dining_table/cut_layout.svg)
 
 ### 2. Walnut & Hard Maple Splayed-Slat Side Table (`20" × 18" × 25"`)
 
@@ -28,7 +28,7 @@ Built to complement physical custom furniture builds featured on **[jonahkadoko.
 
 - **DFA Engineering**: Mirror symmetry collapses **10 compound-angled `1/2"` Hard Maple slats** into just **3 stop-block cut patterns** (Pattern A ×2, Pattern B ×4, Pattern C ×4). Coaxial stopped mortises in the `8/4` Black Walnut arched runner feet and stepped edge spline notches in the `5/4` rounded-corner top self-register every slat to its exact splay angle during glue-up without angled clamping cauls.
 - **Materials Estimate**: `4.91 bd ft` Black Walnut (`5/4`, `8/4` w/ `15%` waste) + `1.82 bd ft` Hard Maple (`1/2"`, `4/4`) (`25` discrete solid parts).
-- **Artifacts**: [`spec.yaml`](models/splayed_c_table/spec.yaml) · [`build.py`](models/splayed_c_table/build.py) · [`.blend` CAD](models/splayed_c_table/splayed_c_table.blend) · [`cut_list.md`](plans/splayed_c_table/cut_list.md) · [`bom.csv`](plans/splayed_c_table/bom.csv)
+- **Artifacts**: [`spec.yaml`](models/splayed_c_table/spec.yaml) · [`build.py`](models/splayed_c_table/build.py) · [`.blend` CAD](models/splayed_c_table/splayed_c_table.blend) · [`cut_list.md`](plans/splayed_c_table/cut_list.md) · [`bom.csv`](plans/splayed_c_table/bom.csv) · [`ortho_views.svg`](plans/splayed_c_table/ortho_views.svg) · [`cut_layout.svg`](plans/splayed_c_table/cut_layout.svg)
 
 ### 3. Whitewashed Cerused Ash Mitered 4-Door Credenza (`68" × 18" × 34"`)
 
@@ -38,7 +38,7 @@ Built to complement physical custom furniture builds featured on **[jonahkadoko.
 
 - **DFA Engineering**: Eliminates awkward 3D miter glue-ups by squaring an internal stopped-dado `3/4"` ash plywood carcass with a rabbeted `1/4"` back panel first, clamping the `14°`-beveled `5/4` front picture frame flat on the bench with `1/4"` miter splines and `3/8"` dowels, and hanging all 4 grain-matched flush-inset doors (`3/32"` reveals) on 6-way screwdriver-adjustable `35mm` concealed Euro hinges with open-frame brushed-nickel pulls.
 - **Materials Estimate**: `9.54 bd ft` Whitewashed Ash (`5/4`, `8/4` w/ `15%` waste) + `2 sheets` `3/4"` Ash Ply + `1 sheet` `1/4"` Ash Ply (`65` discrete solid parts).
-- **Artifacts**: [`spec.yaml`](models/mitered_4door_credenza/spec.yaml) · [`build.py`](models/mitered_4door_credenza/build.py) · [`.blend` CAD](models/mitered_4door_credenza/mitered_4door_credenza.blend) · [`cut_list.md`](plans/mitered_4door_credenza/cut_list.md) · [`bom.csv`](plans/mitered_4door_credenza/bom.csv)
+- **Artifacts**: [`spec.yaml`](models/mitered_4door_credenza/spec.yaml) · [`build.py`](models/mitered_4door_credenza/build.py) · [`.blend` CAD](models/mitered_4door_credenza/mitered_4door_credenza.blend) · [`cut_list.md`](plans/mitered_4door_credenza/cut_list.md) · [`bom.csv`](plans/mitered_4door_credenza/bom.csv) · [`ortho_views.svg`](plans/mitered_4door_credenza/ortho_views.svg) · [`cut_layout.svg`](plans/mitered_4door_credenza/cut_layout.svg)
 
 ---
 
@@ -110,8 +110,8 @@ furniture-cad/
 .\.venv\Scripts\python.exe -m pytest -v
 .\.venv\Scripts\python.exe -m ruff check src tests scripts models
 
-# 3. Export Cut Lists & CSV BOMs for all modeled pieces (and inspect local data/ catalog)
-.\.venv\Scripts\python.exe scripts\export_plans.py --catalog --all
+# 3. Export Cut Lists, CSV BOMs, 2D Ortho SVGs, Kerf Nesting SVGs & Showcase Pack
+.\.venv\Scripts\python.exe scripts\export_plans.py --catalog --all --showcase
 
 # 4. Rebuild .blend CAD & re-render Cycles Studio + Exploded DFA views
 & "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" --factory-startup --background --python models\splayed_c_table\build.py -- --mode all --samples 48
@@ -120,6 +120,7 @@ furniture-cad/
 ```
 
 ### Project Tracking & Documentation
+- **Web Showcase Article (`jonahkadoko.com` Format)**: [`docs/showcase/furnicad_article.md`](docs/showcase/furnicad_article.md) · [`docs/showcase/og_preview.png`](docs/showcase/og_preview.png)
 - **Product Requirements Document**: [`docs/PRD.md`](docs/PRD.md)
 - **Live Roadmap & GitHub Project Board**: [`docs/PROJECT_PLAN.md`](docs/PROJECT_PLAN.md) · [Furniture Cad Board](https://github.com/users/jkadoko/projects/3)
 - **Public Repository Privacy Policy**: [`SECURITY.md`](SECURITY.md)
